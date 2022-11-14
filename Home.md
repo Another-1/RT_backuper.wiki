@@ -7,7 +7,7 @@
 - [RT_uploader.ps1]()
 - [RT_cleaner.ps1]()
 - [RT_restorator.ps1]()
-- [RT_collector.ps1]()
+- [RT_collector.ps1](RT_collector.ps1)
 - [RT_checkVault.ps1]()
 
 ***
